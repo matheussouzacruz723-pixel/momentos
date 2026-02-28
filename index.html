@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trailer de Fotos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Contador e flocos -->
+<div class="top-bar">
+    <div id="contadorDias"></div>
+</div>
+<canvas id="flocos"></canvas>
+
+<!-- Tela inicial dramática -->
+<section class="intro">
+    <div class="overlay">
+        <h1 class="fade">Algumas histórias não começam devagar...</h1>
+        <button onclick="entrar()">Entrar</button>
+    </div>
+</section>
+
+<!-- Blocos de fotos -->
+<section class="bloco" id="parte1">
+    <h2>Nossos momentos</h2>
+    <div class="fotos">
+        <img src="fotos/foto1.jpeg">
+        <img src="fotos/foto2.jpeg">
+        <img src="fotos/foto3.jpeg">
+    </div>
+    <p class="narracao">Cada momento com você é inesquecível.</p>
+</section>
+
+<section class="bloco" id="parte2">
+    <h2>Mais momentos</h2>
+    <div class="fotos">
+        <img src="fotos/foto4.jpeg">
+        <img src="fotos/foto5.jpeg">
+        <img src="fotos/foto6.jpeg">
+    </div>
+    <p class="narracao">Você faz cada dia mais especial.</p>
+</section>
+
+<section class="bloco" id="parte3">
+    <h2>E ainda mais...</h2>
+    <div class="fotos">
+        <img src="fotos/foto7.jpeg">
+        <img src="fotos/foto8.jpeg">
+        <img src="fotos/foto9.jpeg">
+    </div>
+    <p class="narracao">Com você, tudo fica mais vivo.</p>
+</section>
+
+<section class="bloco" id="parte4">
+    <h2>momentos inesquecível</h2>
+    <div class="fotos">
+        <img src="fotos/foto10.jpeg">
+        <img src="fotos/foto11.jpeg">
+        <img src="fotos/foto12.jpeg">
+        <img src="fotos/foto13.jpeg">
+    </div>
+    <p class="narracao">E cada memória é um pedaço do nosso filme.</p>
+    <button onclick="desbloquearTexto()" class="final-btn">Desbloquear Texto</button>
+    <div id="textoFinal" class="texto-final oculto">
+        Desde o dia que eu te vi pela primeira vez, eu sabia que era você. Naquele fundo de sala de aula, com suas amigas, e quando eu te vi envergonhada, eu sabia que te queria pra sempre. Seu sorriso, seu cabelo, o jeito delicado que você tem, tudo me conquistou. Com você, cada dia é uma nova história. Te amo.
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
